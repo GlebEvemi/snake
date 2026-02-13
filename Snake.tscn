@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://b1oova6tjfpj"]
+
+[ext_resource type="Script" uid="uid://c8wc2h14fsmpf" path="res://snake.gd" id="1_3oqyp"]
+[ext_resource type="Texture2D" uid="uid://0hy725j3duri" path="res://icon.svg" id="1_ati24"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3oqyp"]
+size = Vector2(34, 34)
+
+[node name="Snake" type="CharacterBody2D" unique_id=1789789813]
+script = ExtResource("1_3oqyp")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=189865163]
+scale = Vector2(0.313, 0.313)
+texture = ExtResource("1_ati24")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1421295817]
+shape = SubResource("RectangleShape2D_3oqyp")
