@@ -6,12 +6,14 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_3oqyp"]
 size = Vector2(34, 34)
 
-[node name="Snake" type="CharacterBody2D" unique_id=1789789813]
+[node name="Snake" type="Node2D" unique_id=1457141177]
 script = ExtResource("1_3oqyp")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=189865163]
 scale = Vector2(0.313, 0.313)
 texture = ExtResource("1_ati24")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1421295817]
+[node name="Area2D" type="Area2D" parent="." unique_id=1957941057]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1421295817]
 shape = SubResource("RectangleShape2D_3oqyp")
